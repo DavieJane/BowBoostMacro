@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "bowboost",
+  "version": "${version}",
+  "name": "BowBoost",
+  "description": "Press a key to lock your aim and fire a bow boost shot.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.bowboost.BowBoostClient"],
+    "modmenu": ["com.bowboost.gui.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  },
+  "suggests": { "modmenu": "*", "sodium": "*" }
+}
